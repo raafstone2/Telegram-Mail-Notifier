@@ -1,167 +1,3 @@
-🔴
-پروکسی پرقدرت
-⚡
-https://t.me/proxy?server=mogokoko.mazhol.info.&port=6600&secret=2I25nuNyHw_LQKT_Y7XNKA
-https://t.me/proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
-https://t.me/proxy?server=87.248.144.152&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
-https://t.me/proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
-https://t.me/proxy?server=87.248.144.154&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
-https://t.me/proxy?server=87.248.144.167&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
-Link:
-@v2raytun_kanfing
-
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiNjcuMjIwLjk1LjMiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkB2MnJheXR1bl9rYW5maW5nIiwic2N5IjoiYXV0byIsInNuaSI6IjY3LjIyMC45NS4zIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#%40v2raytun_kanfing
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiNjcuMjIwLjk1LjMiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJAdjJyYXl0dW5fa2FuZmluZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiY29tbXVuaXR5LmZhc3RseS5zdGVhbXN0YXRpYy5jb20iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkB2MnJheXR1bl9rYW5maW5nIiwic2N5IjoiYXV0byIsInNuaSI6ImNvbW11bml0eS5mYXN0bHkuc3RlYW1zdGF0aWMuY29tIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJAdjJyYXl0dW5fa2FuZmluZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#%40v2raytun_kanfing
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@leviko-se4581.shopingggg.ir:48115?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@leviko-it8672.shopingggg.ir:8388#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@leviko-fr1459.shopingggg.ir:443#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppN1R1NGxlbGdtb01ERVZk@20.238.51.38:443#v2raytun_kanfing
-﻿
-وصل شدی رای اکشن یادت نره
-✔️
-جهت خرید سرور
-👇
-👇
-@Muhammad_4502
-💳
-Link:
-@v2raytun_kanfing
-
-⭕️
-🔺
-تمامی مدارس
-#پاوه
-در تمام مقاطع تحصیلی تعطیل شد.
-▪️
-منتظر تعطیلی دیگر شهر های
-#جوانرود
-و
-#ثلاث
-و
-#روانسر
-باشید در همین کانال اطلاع رسانی خواهد
-⭕️
-🔺
-تمامی مدارس استان
-#کوردستان
-فردا یکشنبه ٨ آذرماه
-#تعطیل
-شد.
-▪️
-تمام مدارس
-#دهگلان
-،
-#سنندج
-،
-#سقز
-،
-#بانه
-و
-#مریوان
-با هدف پیشگیری از گسترش آنفلوآنزا غیر حضوری است.
-Link:
-@v2raytun_kanfing
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#%40v2raytun_kanfing
-vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#%40v2raytun_kanfing
-vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#%40v2raytun_kanfing
-vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAdjJyYXl0dW5fa2FuZmluZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40v2raytun_kanfing
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@162.159.254.201:443?path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%40v2raytun_kanfing
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2053?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#%40v2raytun_kanfing
-vless://976f82d9-0e6b-40ed-9c09-cafd06c4bc98@135.126.21.141:47443?security=reality&encryption=none&pbk=2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=tg.mech-pro.online&sid=73c41be2#%40v2raytun_kanfing
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.108.116.98:19999#%40v2raytun_kanfing
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
-﻿
-وصل شدی رای اکشن یادت نره
-✔️
-جهت خرید سرور
-👇
-👇
-@Muhammad_4502
-💳
-Link:
-@v2raytun_kanfing
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw@49.51.39.148:443#%40v2raytun_kanfing
-vless://b73a8f0b-0aad-4272-bd40-bc5d0e918d38@38.59.243.225:4076?security=reality&encryption=none&pbk=MnJgQSRNwrlqHe1jPhOJBEhVCZvcLIajf7CegwtV0Fg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@40.160.86.43:8388#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#%40v2raytun_kanfing
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.108.116.98:19999#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#%40v2raytun_kanfing
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40v2raytun_kanfing
-vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAdjJyYXl0dW5fa2FuZmluZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%40v2raytun_kanfing
-وصل شدی رای اکشن یادت نره
-✔️
-جهت خرید سرور
-👇
-👇
-@Muhammad_4502
-💳
-Link:
-@v2raytun_kanfing
-
-زندگیت چطور میگذره ایرانی؟
-Link:
-@v2raytun_kanfing
-
-پروکسی قوی
-https://t.me/proxy?server=49.13.84.92&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-پروکسی جدید  همه اپراتور
-قوی
-Link:
-@v2raytun_kanfing
-
-vless://5f06d628-56ac-49d0-ad60-99f185796a19@109.176.202.177:443?security=reality&encryption=none&pbk=4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=ec77cd113fc57140#%40v2raytun_kanfing
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#%40v2raytun_kanfing
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@92.118.206.218:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=dur.sky-vault.top&sid=3cbc3d737fb9c4af#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#%40v2raytun_kanfing
-vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#%40v2raytun_kanfing
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.108.116.98:19999#%40v2raytun_kanfing
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#%40v2raytun_kanfing
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@40.160.86.43:8388#%40v2raytun_kanfing
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw@49.51.39.148:443#%40v2raytun_kanfing
-وصل شدی رای اکشن یادت نره
-✔️
-جهت خرید سرور
-👇
-👇
-@Muhammad_4502
-💳
-Link:
-@v2raytun_kanfing
-
 ‼️
 عراق مرز با ایران رو سیم خاردار گذاشته!
 Link:
@@ -260,5 +96,81 @@ Link:
 🚨
 ایزنکوت:
 ما از سخنان ترامپ در مورد ضرورت دستیابی به گسترده‌ترین اجماع ملی ممکن قبل از آغاز یک جنگ گسترده علیه ایران حمایت می‌کنیم.
+Link:
+@v2raytun_kanfing
+
+https://t.me/proxy?server=cooo.goalir.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+https://t.me/proxy?server=Iarn.goalir.co.uk&port=8080&secret=79e344818749bd7ac519130220c25d09
+Link:
+@v2raytun_kanfing
+
+⭕️
+حداقل مبلغِ خرید هر شارژ ، 50 هزارتومن شد!
+Link:
+@v2raytun_kanfing
+
+🎥
+درصورت مشاهده این علائم بمونید خونه:
+♦️
+سردرد (سنگینی سر)
+♦️
+بدن درد
+♦️
+گرفتگی گوش
+♦️
+خارش و درد گلو
+♦️
+سرگیجه
+♦️
+بی حالی
+♦️
+شما در حال ورود به حداقل 5 روز بیماری ویروسی هستید (سرایت به دیگران)
+Link:
+@v2raytun_kanfing
+
+✅
+پروکسی قوی
+🇩🇪
+https://t.me/proxy?server=cooo.goalir.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+🔘
+پروکسی همه اپراتور ها
+Link:
+@v2raytun_kanfing
+
+vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAdjJyYXl0dW5fa2FuZmluZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#%40v2raytun_kanfing
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%40v2raytun_kanfing
+vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?path=%2F700gvl&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#%40v2raytun_kanfing
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#%40v2raytun_kanfing
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%40v2raytun_kanfing
+vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40v2raytun_kanfing
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443#%40v2raytun_kanfing
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#%40v2raytun_kanfing
+vless://5f06d628-56ac-49d0-ad60-99f185796a19@45.154.96.24:443?security=none&encryption=mlkem768x25519plus.native.0rtt.Ibcq1FQeC_sopmaHvRCJgJJSBmjEMeqG44mtp1pJZ0td-sN7dFCtXoBLIVKMkZsa4Xu7hDcSAJBuLJsSGGQ6BkQSx4Wov5d8-Bu6Z7dmo1DKDpE3DIcg5htxcChy9Fo2k8hZwuKWnzgbw_RDRQnKIDmNEWl5wwI-kVQc3UkCoJuyT1S7wjSrvMm0HEcpvSQHERRXSoE8XOQlsgCt5wUxv4F69SN1cbp56PohMkaTSKuorDW_M3DC41V37MgzTBoj-Shq3koWqFx6G1FkqUkxS_CaV3CtBvWMrvc13giSycQb5xaAhONfjfC_sBEhvcyMyZWliNk93-WYLrVHwJN8NGCvQZJfAzBR8cST8AhX93k3ynVs-XMrs_VgKWrGcbhE-IFPooBUFVWvC5GmQ-Id9AJCnhQM9Ai3qBCI4Qmfm3HOOtgCCpzLMDWS6MVTNxrGv5gEGkAjvouTadUqYEvLRbfFx1abL3oVhrTCNJEVFdZr1XN5KcqSFDlYBsgpkLoXTWVmj6UjivVq_je3BTYNdErP8eSJHOiijoKqEqm5Enu23Um5jRoVohCIwVwFsthFZ3uYD3M-cvpRjtiBlGk21smAOnqwmmlzQGBI4PRtPVe-MdKUFwQjvrZqc8qdXgelWsswlLXMlzwXpgBdZNNyVPFrk9WaQLebjnnKyLJPnFMnoNc3zrGt1WtIOnsZdPhIrRVH-tghFuoO_qa2LBQN9TbAjlA4v-Ot5SBBzUyQCIDMBwQpqxyIKmS3EESc4dOh1xSZH9o0ZyrCHRKH9qiOYlZRGpZFGBrBjPRfPhFrfdpCqeSNimWk-nBQJrqHpIwdVxsQfYO9DirGxmDHqvmCuEgbRSCzaaCqrcE0kdYrgvSau-mP3QsoXNVyBHRBanAl_chnOTE-ABgu2sXM3dMzvEQub4k_jqanZqWNt1SRjfQW82pZ3REpqHogsugNiQa3Vnmr9bI104JHrqoM00kIEQR2z6KLBNGTllhXWZeiwaKpJ6wONFq96hbHc-VpQTu2jfkafPmhPdVb_rFHyAqwy8WgrVRI01lGzNNn0tkMOdwloBYVaXiYNDy1K9YWJTpESIYFGBo_q3KawUtEiWDOe8U5SvO_hHJyMYFYXsJIAPUkNvJNTnCoUEIcQfqDV-h1QWF01yCEnsjIIoFY9qfEkFc_PWcC8dyrxuJDSHESD4wi9mKg7ahSNnlLDLBNKpk2wcYZgla7XJui4IV_QukaWluCqMM2hFmH_aUgbxRuOLcNUGOWZqfF4RSFv0nLWxGKERxjb8Ec15Wcl1B2P8vHpPywdlZ5U0V10kUcZTJ4jinPlgMBSQgaEwE59CogtQkcvIyAaIbGdkWhO0OR8VcbQFFivIJsQUy_pKmycJAHUxYIQAgYMcYG5kSP2JqOySBBVGRIz4dokIt0NAZp_4GqiMSrQryO8sKJjMScUKYrdSpqP5BaVfmht1qNpnDC7BQLlDgVY7OTDMy1nCN0zqYln0KVLskRltAinKXGiPOiPAIV2MaUbhOAEUIqd8mWDmOH9mswMFLUAKvleELNWhUfZDMrapVJiwu8fS60iXne558&headerType=http&type=tcp#%40v2raytun_kanfing
+vless://81fca083-427c-4832-b8c8-b6186ce544ee@45.154.96.24:443?security=none&encryption=mlkem768x25519plus.native.0rtt.Ibcq1FQeC_sopmaHvRCJgJJSBmjEMeqG44mtp1pJZ0td-sN7dFCtXoBLIVKMkZsa4Xu7hDcSAJBuLJsSGGQ6BkQSx4Wov5d8-Bu6Z7dmo1DKDpE3DIcg5htxcChy9Fo2k8hZwuKWnzgbw_RDRQnKIDmNEWl5wwI-kVQc3UkCoJuyT1S7wjSrvMm0HEcpvSQHERRXSoE8XOQlsgCt5wUxv4F69SN1cbp56PohMkaTSKuorDW_M3DC41V37MgzTBoj-Shq3koWqFx6G1FkqUkxS_CaV3CtBvWMrvc13giSycQb5xaAhONfjfC_sBEhvcyMyZWliNk93-WYLrVHw
+
+N8NGCvQZJfAzBR8cST8AhX93k3ynVs-XMrs_VgKWrGcbhE-IFPooBUFVWvC5GmQ-Id9AJCnhQM9Ai3qBCI4Qmfm3HOOtgCCpzLMDWS6MVTNxrGv5gEGkAjvouTadUqYEvLRbfFx1abL3oVhrTCNJEVFdZr1XN5KcqSFDlYBsgpkLoXTWVmj6UjivVq_je3BTYNdErP8eSJHOiijoKqEqm5Enu23Um5jRoVohCIwVwFsthFZ3uYD3M-cvpRjtiBlGk21smAOnqwmmlzQGBI4PRtPVe-MdKUFwQjvrZqc8qdXgelWsswlLXMlzwXpgBdZNNyVPFrk9WaQLebjnnKyLJPnFMnoNc3zrGt1WtIOnsZdPhIrRVH-tghFuoO_qa2LBQN9TbAjlA4v-Ot5SBBzUyQCIDMBwQpqxyIKmS3EESc4dOh1xSZH9o0ZyrCHRKH9qiOYlZRGpZFGBrBjPRfPhFrfdpCqeSNimWk-nBQJrqHpIwdVxsQfYO9DirGxmDHqvmCuEgbRSCzaaCqrcE0kdYrgvSau-mP3QsoXNVyBHRBanAl_chnOTE-ABgu2sXM3dMzvEQub4k_jqanZqWNt1SRjfQW82pZ3REpqHogsugNiQa3Vnmr9bI104JHrqoM00kIEQR2z6KLBNGTllhXWZeiwaKpJ6wONFq96hbHc-VpQTu2jfkafPmhPdVb_rFHyAqwy8WgrVRI01lGzNNn0tkMOdwloBYVaXiYNDy1K9YWJTpESIYFGBo_q3KawUtEiWDOe8U5SvO_hHJyMYFYXsJIAPUkNvJNTnCoUEIcQfqDV-h1QWF01yCEnsjIIoFY9qfEkFc_PWcC8dyrxuJDSHESD4wi9mKg7ahSNnlLDLBNKpk2wcYZgla7XJui4IV_QukaWluCqMM2hFmH_aUgbxRuOLcNUGOWZqfF4RSFv0nLWxGKERxjb8Ec15Wcl1B2P8vHpPywdlZ5U0V10kUcZTJ4jinPlgMBSQgaEwE59CogtQkcvIyAaIbGdkWhO0OR8VcbQFFivIJsQUy_pKmycJAHUxYIQAgYMcYG5kSP2JqOySBBVGRIz4dokIt0NAZp_4GqiMSrQryO8sKJjMScUKYrdSpqP5BaVfmht1qNpnDC7BQLlDgVY7OTDMy1nCN0zqYln0KVLskRltAinKXGiPOiPAIV2MaUbhOAEUIqd8mWDmOH9mswMFLUAKvleELNWhUfZDMrapVJiwu8fS60iXne558&headerType=http&type=tcp#%40v2raytun_kanfing
+وصل شدی رای اکشن یادت نره
+✔️
+جهت خرید سرور
+👇
+👇
+@Muhammad_4502
+💳
+Link:
+@v2raytun_kanfing
+
+🔴
+اگه این نسل جدیده من ریدم تو این نسل
+پسره به مامانش میگه فردا برای جلسه مدرسه خودشو داف کنه تا همه دوستاش کیف کنن
+Link:
+@v2raytun_kanfing
+
+✅
+پروکسی قوی
+🇫🇮
+https://t.me/proxy?server=FaJan.goalir.co.uk&port=9443&secret=YyEEgYdJXfrFmgMCIMJdjjAB
+پروکسی تازه همه اپراتور ها
+⭕️
 Link:
 @v2raytun_kanfing
