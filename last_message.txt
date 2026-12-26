@@ -1,40 +1,3 @@
-🛡
-نسخه‌ی 2.1.8 اندروید UAC SNI Spoofer منتشر شد
-🚀
-تغییرات نسخه 2.1.8:
-🛰
-XHope و MASQUE Scout ( موتورهای PoW و Direct )
-🔹
-دو مسیر اختصاصی که قبل از اتصال، عبور واقعی ترافیک را بررسی میکنن — نه مسیری که فقط در ظاهر بازه
-🔹
-در حالت خودکار همزمان با HTTP/2 تست میشن و هر کدوم زودتر جواب سالم بده انتخاب میشه
-🧅
-موتور Tor
-🔹
-پل‌های WebTunnel و obfs4 همزمان تست میشن؛ اتصال سریع‌تر
-🔹
-برنامه روی سریع‌ترین پل‌ها میمونه تا پینگ بهتر بشه
-🔹
-پنل «مسیرهای موازی» و انتخاب نوع پل
-⚡️
-موتور Direct
-🔹
-مشکلات اتصال به احتمال زیاد رفع شده
-🔹
-ظاهر جدید و ساده‌تر تنظیمات
-🛡
-موتور PoW
-🔹
-روش اتصال پیش‌فرض روی «خودکار»
-🏠
-صفحه خانه
-🔹
-گزینه «جمینای باز نمیشه؟ اینجا بزن» در Direct و Tor برای باز شدن سایت‌های بلاک‌شده بیشتر
-🔹
-انتخاب سرویس خروجی از همین صفحه در Direct
-Link:
-@v2raytun_kanfing
-
 فول متصل
 ✅
 سرعت موشکی و وحشیانه
@@ -316,5 +279,86 @@ Link:
 پروکسی
 |
 پروکسی
+Link:
+@v2raytun_kanfing
+
+پروکسی جدید
+https://t.me/proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+Link:
+@v2raytun_kanfing
+
+📡
+OpenVPN | CONFIG
+⚡
+Fast • Stable • Low Ping
+Vip..
+🎮
+Optimized for Gaming & Daily Use
+🔐
+Secure & Reliable Connection..
+🚀
+Smooth Performance • Better Stability
+🔄
+Getting a Retry error?...
+Simply tap Retry 4–5 times and it should connect.
+💙
+Enjoy the connection & stay connected...
+╰➤
+@v2raytun_kanfing
+
+تحقیقات عصب‌شناسی نشون می‌ده که نوشتن با قلم روی کاغذ، الگوهای ارتباطی متفاوت و گسترده‌تری رو در مغز نسبت به تایپ کردن فعال می‌کنه.
+وقتی افکارتون رو روی کاغذ می‌نویسید، به ذهنتون فرصت می‌دید تا از سرعت افکار کم کنه، احساسات پراکنده رو مرتب کنه و مسائل رو با وضوح بیشتری ببینه.
+گاهی جواب چیزی که ساعت‌ها ذهنتون رو درگیر کرده، لابه‌لای همون چند خطیه که روی کاغذ می‌نویسید...
+همراه
+|
+همراه
+پروکسی
+|
+پروکسی
+پروکسی
+|
+پروکسی
+|
+پروکسی
+پروکسی
+|
+پروکسی
+|
+پروکسی
+پروکسی
+|
+پروکسی
+|
+پروکسی
+پروکسی
+|
+پروکسی
+|
+پروکسی
+پروکسی
+|
+پروکسی
+|
+پروکسی
+🔥
+@v2raytun_kanfing
+
+vmess://eyJhZGQiOiJubmZyLnN1YmxpbmtwbGFzLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjIzN2Y2YzRlLTM4ODQtNGQ3Yi05MDM2LTEyYmY3MGE1YWRjZiIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjM3NzAzIiwicHMiOiJAdjJyYXl0dW5fa2FuZmluZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIiwidmNuIjoiIn0=
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#%40v2raytun_kanfing
+vless://a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q&pbk=H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08&host=DanDanWhSpHist%2FDe_Ssolm7&headerType=none&fp=chrome&spx=%2F3d2922d4f259695&type=tcp&sni=www.sony.com.tr&sid=9e#%40v2raytun_kanfing
+vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS45NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkB2MnJheXR1bl9rYW5maW5nIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://5cddd303-5908-4838-b90f-edc5044ff969@leviko-nl3087.shopingggg.ir:8443?security=reality&encryption=none&pbk=ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl20.zelviroi.org&sid=d81829213f791f06#%40v2raytun_kanfing
+vless://63c3eab5-4333-463c-aaff-e2b1dfbadad5@leviko-se0632.shopingggg.ir:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Du8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws92-a1f3.ir-learn.com#%40v2raytun_kanfing
+vless://991a2857-4944-42d7-b5da-cd62e102efee@leviko-al7241.shopingggg.ir:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&headerType=none&fp=chrome&spx=%2FHesarWeb&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#%40v2raytun_kanfing
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch9846.shopingggg.ir:19999#%40v2raytun_kanfing
+vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@leviko-ie5075.shopingggg.ir:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#%40v2raytun_kanfing
+vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=aws32-6220.ir-learn.com#%40v2raytun_kanfing
+وصل شدی رای اکشن یادت نره
+✔️
+جهت خرید سرور
+👇
+👇
+@Muhammad_4502
+💳
 Link:
 @v2raytun_kanfing
